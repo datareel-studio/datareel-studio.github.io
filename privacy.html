@@ -30,7 +30,7 @@
   <ul>
     <li>Once a day we read new comments on our videos. We keep the comment text, its date, its like count and the video it belongs to. We do not keep the author's name, channel or any other identifier.</li>
     <li>The text is sent to Anthropic's API (Claude) to sort it (question, possible error, suggestion, opinion, spam) and to draft a reply that a person reviews. Anthropic does not use API data to train its models.</li>
-    <li>We use the stored comments only to improve our videos and to choose future topics. They are kept in our private cloud storage and never sold or shared.</li>
+    <li>We use the stored comments only to improve our videos and to choose future topics. They are kept in our private cloud storage for at most 30 days, then deleted automatically, and never sold or shared.</li>
     <li>We do not collect any other data about viewers or subscribers.</li>
   </ul>
 
@@ -59,7 +59,7 @@
 
   <hr>
   <h2 lang="it">In breve (italiano)</h2>
-  <p lang="it">datareel è un canale YouTube sui dati pubblici italiani. Il nostro software carica i video solo sul nostro canale, con il permesso <code>youtube.upload</code>. Ogni giorno legge i commenti ai nostri video (permesso <code>youtube.force-ssl</code>) per rispondere alle domande e correggere eventuali errori: salviamo il testo del commento ma non il nome o il canale di chi l'ha scritto, e lo facciamo classificare da Claude (Anthropic). Il software non pubblica né modifica commenti: le risposte le scrive una persona. Non usiamo cookie né sistemi di tracciamento. Gli stessi video sono pubblicati come Reel sulla nostra Pagina Facebook, e i commenti lì sono trattati allo stesso modo. I permessi si possono revocare in qualsiasi momento dalle impostazioni dell'account Google o di Facebook. Per la cancellazione dei dati vedi <a href="data-deletion.html">questa pagina</a>.</p>
+  <p lang="it">datareel è un canale YouTube sui dati pubblici italiani. Il nostro software carica i video solo sul nostro canale, con il permesso <code>youtube.upload</code>. Ogni giorno legge i commenti ai nostri video (permesso <code>youtube.force-ssl</code>) per rispondere alle domande e correggere eventuali errori: salviamo il testo del commento per 30 giorni al massimo, ma non il nome o il canale di chi l'ha scritto, e lo facciamo classificare da Claude (Anthropic). Il software non pubblica né modifica commenti: le risposte le scrive una persona. Non usiamo cookie né sistemi di tracciamento. Gli stessi video sono pubblicati come Reel sulla nostra Pagina Facebook, e i commenti lì sono trattati allo stesso modo. I permessi si possono revocare in qualsiasi momento dalle impostazioni dell'account Google o di Facebook. Per la cancellazione dei dati vedi <a href="data-deletion.html">questa pagina</a>.</p>
 
   <footer><a href="./">Home</a> · <a href="data-deletion.html">Data deletion</a> · <a href="https://www.youtube.com/@datareelit">YouTube</a></footer>
 </main>
