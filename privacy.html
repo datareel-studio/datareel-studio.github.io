@@ -12,13 +12,13 @@
   <header><img src="mark.svg" alt=""><a class="wordmark" href="./">data<b>reel</b></a></header>
 
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 1 December 2026 (comments and Facebook added)</p>
+  <p class="muted">Last updated: 3 December 2026 (comment ids, daily email, token storage and website hosting made explicit)</p>
 
   <h2>What datareel is</h2>
-  <p>datareel is a YouTube channel (<a href="https://www.youtube.com/@datareelit">@datareelit</a>) that publishes short videos about Italian open data. The videos are produced by our own internal software, the "datareel pipeline", which also uploads them to our channel through the YouTube Data API.</p>
+  <p>datareel is a YouTube channel (<a href="https://www.youtube.com/@datareelit">@datareelit</a>) with a Facebook Page, that publishes short videos about public data that matter in Italy. The videos are produced by our own internal software, the "datareel pipeline", which also uploads them to our channel through the YouTube Data API and to our Page through Meta's Graph API.</p>
 
   <h2>Who uses the application</h2>
-  <p>The datareel pipeline is used only by the datareel team, to upload videos to the datareel channel. It is not offered to the public, and it does not access any other person's Google or YouTube account.</p>
+  <p>The datareel pipeline is used only by the datareel team, to publish videos on the datareel channel and Page and to read the comments on them. It is not offered to the public, and it does not access any other person's Google or YouTube account.</p>
 
   <h2>Data we access through Google APIs</h2>
   <ul>
@@ -28,9 +28,10 @@
 
   <h2>Comments on our videos</h2>
   <ul>
-    <li>Once a day we read new comments on our videos. We keep the comment text, its date, its like count and the video it belongs to. We do not keep the author's name, channel or any other identifier.</li>
-    <li>The text is sent to Anthropic's API (Claude) to sort it (question, possible error, suggestion, opinion, spam) and to draft a reply that a person reviews. Anthropic does not use API data to train its models.</li>
-    <li>We use the stored comments only to improve our videos and to choose future topics. They are kept in our private cloud storage for at most 30 days, then deleted automatically, and never sold or shared.</li>
+    <li>Once a day we read new comments on our videos. We keep the comment text, its date, its like count, its id and link, the video it belongs to, and the category and one-line summary described below. We do not keep the author's name, channel or profile; the link opens the public comment, where the platform shows its author.</li>
+    <li>The text is sent to Anthropic's API (Claude) to sort it (question, possible error, suggestion, opinion, spam) and to draft a reply that a person reviews. The author's name is not sent. Anthropic does not use API data to train its models.</li>
+    <li>New comments, with the draft replies, are also emailed to our own mailbox through the email service Resend. The automatic deletion below covers our cloud storage, not these emails.</li>
+    <li>We use the stored comments only to improve our videos and to choose future topics. They are kept in our private cloud storage for at most 30 days, then deleted automatically; comments removed from the platform are removed from it at the next daily check. To avoid processing a comment twice, we keep its id alone for as long as the comment is online, and up to 30 days after. Comments are never sold, and are shared only with the services named here, to do this work.</li>
     <li>We do not collect any other data about viewers or subscribers.</li>
   </ul>
 
@@ -44,7 +45,7 @@
   <ul>
     <li>The same pipeline publishes our videos as Reels on our own Facebook Page, through a Meta app that only the datareel team uses (permissions <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>, and <code>pages_read_user_content</code> to read comments on our posts).</li>
     <li>Comments on our Facebook posts are handled exactly like YouTube comments above: text kept without the author's name or profile, sorted by Claude, never answered automatically.</li>
-    <li>The access token is stored only as an encrypted secret in our private build system. Use of Meta products is subject to the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</li>
+    <li>The access token is stored as an encrypted secret in our private build system and on the Page owner's computer. Use of Meta products is subject to the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</li>
     <li>How to have data deleted: see <a href="data-deletion.html">Data deletion</a>.</li>
   </ul>
 
@@ -52,14 +53,14 @@
   <p>Access can be revoked at any time from <a href="https://myaccount.google.com/permissions">Google Account → Third-party connections</a>, and for Meta from Facebook → Settings → Business integrations.</p>
 
   <h2>Viewers</h2>
-  <p>This website and our videos do not use cookies, analytics or tracking of their own. When you watch on YouTube or Facebook, their own policies apply.</p>
+  <p>This website and our videos do not use cookies, analytics or tracking of their own. The website is hosted on GitHub Pages: GitHub logs visitors' IP addresses for security (see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). When you watch on YouTube or Facebook, their own policies apply.</p>
 
   <h2>Contact</h2>
   <p>Through the contact details on our <a href="https://www.youtube.com/@datareelit/about">YouTube channel</a>.</p>
 
   <hr>
   <h2 lang="it">In breve (italiano)</h2>
-  <p lang="it">datareel è un canale YouTube sui dati pubblici italiani. Il nostro software carica i video solo sul nostro canale, con il permesso <code>youtube.upload</code>. Ogni giorno legge i commenti ai nostri video (permesso <code>youtube.force-ssl</code>) per rispondere alle domande e correggere eventuali errori: salviamo il testo del commento per 30 giorni al massimo, ma non il nome o il canale di chi l'ha scritto, e lo facciamo classificare da Claude (Anthropic). Il software non pubblica né modifica commenti: le risposte le scrive una persona. Non usiamo cookie né sistemi di tracciamento. Gli stessi video sono pubblicati come Reel sulla nostra Pagina Facebook, e i commenti lì sono trattati allo stesso modo. I permessi si possono revocare in qualsiasi momento dalle impostazioni dell'account Google o di Facebook. Per la cancellazione dei dati vedi <a href="data-deletion.html">questa pagina</a>.</p>
+  <p lang="it">datareel è un canale YouTube, con una Pagina Facebook, sui dati pubblici che contano in Italia. Il nostro software carica i video solo sui nostri canali: su YouTube con il permesso <code>youtube.upload</code>. Ogni giorno legge i commenti ai nostri video (permesso <code>youtube.force-ssl</code>) per rispondere alle domande e correggere eventuali errori: nel nostro archivio salviamo il testo e il link del commento per 30 giorni al massimo, ma non il nome o il canale di chi l'ha scritto, e lo facciamo classificare da Claude (Anthropic). I commenti nuovi arrivano anche alla nostra casella email tramite Resend: la cancellazione automatica non riguarda queste email. L'identificativo del commento, da solo, resta finché il commento è online e fino a 30 giorni dopo. Il software non pubblica né modifica commenti: le risposte le scrive una persona. Non usiamo cookie né sistemi di tracciamento; il sito è ospitato su GitHub, che registra gli indirizzi IP per sicurezza. Gli stessi video sono pubblicati come Reel sulla nostra Pagina Facebook, e i commenti lì sono trattati allo stesso modo. I permessi si possono revocare in qualsiasi momento dalle impostazioni dell'account Google o di Facebook. Per la cancellazione dei dati vedi <a href="data-deletion.html">questa pagina</a>.</p>
 
   <footer><a href="./">Home</a> · <a href="data-deletion.html">Data deletion</a> · <a href="https://www.youtube.com/@datareelit">YouTube</a></footer>
 </main>
